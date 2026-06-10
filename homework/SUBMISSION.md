@@ -1,15 +1,16 @@
 # Submission
 
-Заполните файл перед отправкой PR.
-
 ## Ссылка на репозиторий с заданием
 
-- Repo URL: `<вставьте ссылку на ваш репозиторий>`
+- Repo URL: https://github.com/DmitriiOrel/rag-gutenberg-homework
 
 ## Автор
 
-- ФИО / ник: `<укажите>`
+- Ник: DmitriiOrel
 
 ## Комментарий
 
-- Кратко: что реализовано, какие данные использованы, что улучшено.
+- Реализован учебный RAG над открытыми текстами Project Gutenberg.
+- Pipeline: ingest -> chunking -> TF-IDF index -> retrieval -> demo-answer -> Streamlit UI.
+- В `datasets.json` 1250 текстовых записей, после нарезки - 1667 чанков.
+- Есть 3 demo-вопроса, 1 negative-вопрос с отказом, README с логами проверки и 11 green tests.
